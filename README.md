@@ -1,19 +1,19 @@
-# Network Packet Sniffer <br>
-A Python-based network packet sniffing tool developed during my Cyber Security internship at Arch Technologies. <br>
+# Keylogging Mechanism <br>
+A security project developed during my internship at Arch Technologies to understand how keystroke interception works. <br>
 
 ## Features <br>
-- Captures live network packets. <br>
-- Analyzes packet headers and protocols. <br>
-- Demonstrates the basics of network traffic monitoring and analysis. <br>
+- Captures keyboard inputs in real-time. <br>
+- Saves logs to a local file for analysis. <br>
+- Demonstrates the importance of endpoint security. <br>
 
 ## Technologies Used <br>
 - **Python** <br>
-- **Scapy:** Used for packet manipulation and sniffing. <br>
+- **Pynput:** A library used to control and monitor input devices. <br>
 
 ## How it Works <br>
-- The script initializes the network interface to listen for traffic. <br>
-- It captures raw packets and filters them based on criteria. <br>
-- The captured data is displayed in the terminal for monitoring. <br>
+- The script uses the `pynput` listener to track keystrokes. <br>
+- Every key press is captured and recorded. <br>
+- Data is securely stored in a log file for review. <br>
 
-## Disclaimer <br>
-*This tool is for educational purposes only. Do not use it on unauthorized networks.*
+## Important Security Note <br>
+*This project is strictly for educational purposes to understand security vulnerabilities. Misuse of such tools is illegal and unethical.*
